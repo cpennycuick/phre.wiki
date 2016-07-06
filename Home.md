@@ -3,7 +3,11 @@
 **PHP HTML Report Engine**  
 This is a PDF report engine based on generated HTML powered by wkhtmltopdf, written in PHP. It is designed to be quick and as efficient as possible with large data sets and with little memory overhead.
 
-[Documentation Reference](Documentation-Reference) (TODO)
+- [Documentation Reference](Documentation-Reference) (TODO)
+- [Features](#features)
+- [Examples](#examples)
+- [Installation](#installation)
+- [Configuration](#configuration)
 
 ## Features
 
